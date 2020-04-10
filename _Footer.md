@@ -1,3 +1,1 @@
-### O que é um custom footer?###  
-
-# Algo que fica sempre em Baixo...
+### ahhhhhhhhhhhhhhhhhhhhhhhhh
