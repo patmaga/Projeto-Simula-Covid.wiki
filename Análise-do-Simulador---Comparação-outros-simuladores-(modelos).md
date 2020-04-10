@@ -2,9 +2,10 @@
 
 Análise do próprio modelo em si. O software construído no ambiente de modelagem programável multiagente NetLogo é uma ferramenta complexa com variáveis dinâmicas - estudá-lo é importante para compreender a relevância dos parâmetros e como a interação entre os agentes se reflete nas curvas de distribuição. Neste objetivo específico iremos comparar o software com diversos outros modelos semelhantes detalhados no Apêndice 2 deste projeto.
 
-## Desenvolvimento do Texto
+## Desenvolvimento do Nosso simulador 
 
-Nosso simulador blablabla
+O modelo pode ser aprimorado com a incorporação de novos fatores, como proporção de infecções leves/severas. Dinâmicas  mais complexas podem ser introduzidas, permitindo variar o percentual de adesão ao confinamento ao longo do tempo ou simulando diferentes cenários de início/encerramento de políticas de quarentena.
+
 
 ### Outros Modelos de Simulação sobre o coronavírus (que pretendemos analisar).
 
@@ -41,28 +42,3 @@ https://covid19.healthdata.org/united-states-of-america
 
  
 
-Paty!
-
-## Modelos matemáticos
-A lista abaixo não representa a totalidade dos modelos disponíveis, mas aqueles que até o presente momento julgamos serem relevantes para a comparação com o MD Corona. 
-
-Yeghikyan G. 
-https://towardsdatascience.com/modelling-the-coronavirus-epidemic-spreading-in-a-city-with-python-babd14d82fa2;
- 
-Romer P. https://paulromer.net/covid-sim-part2/; 
-
-(Steves, 2020)
-https://www.washingtonpost.com/graphics/2020/health/corona-simulation-portuguese/; 
-
-Guimarães http://guimaraes.bio.br/virus_cidade.html; 
- 
-(Hill et al., 2020) https://alhill.shinyapps.io/COVID19seir/; 
-
-Goh  http://gabgoh.github.io/COVID/index.html; 
-
-CHIME https://penn-chime.phl.io/, 
-
-(Ferguson et al., 2020)
-https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf  .
-
-## Links de simuladores 
