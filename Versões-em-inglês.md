@@ -4,4 +4,3 @@ Traduzir o modelo e os artigos para o inglês e somar na colaboração acadêmic
 
 Traduzir a pesquisa para o inglês a fim de facilitar a comunicação com a colaboração internacional.
 
-Porque fomos colocar isso no projeto?
