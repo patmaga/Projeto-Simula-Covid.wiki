@@ -14,7 +14,6 @@ O modelo pode ser aprimorado com a incorporação de novos fatores, como propor�
 
 * chegar a definição de "chance" na epidemiologia. Ao que parece a definição é: 
 Chance = % de ter/ % não ter; 
-
  Eles tb usam Razao de chance. Que seria a chance em dois cenários diferentes.(tipo fumante over Nao fumante)
 
 * chance de recuperação pode ser função do numero de infectados (quanto mas infectados menor a chance de ter tratamento adequado) e da condição do indivíduo (proximo ponto). No futuro pode ser função também da capacidade do sistema de saúde. 
@@ -22,6 +21,6 @@ Mas isso num sistema calibrado (URGENTE).
 
 * Reclassificar as turtles em diferentes condições de saúde e idade. 10% da população é vulnerável (doenças pré existente - como definir esse numero?). Essa função da condição do indivíduo leva em conta se é vulnerável e qual a idade. Isso vira um cociente que peso na chance de recuperação. 
 
- E eu acho que não faz sentido mt morrer de velhice…. Talvez tirar essa possibilidade. (discutir)
+*  E eu acho que não faz sentido mt morrer de velhice…. Talvez tirar essa possibilidade. (discutir)
 
 
