@@ -1,4 +1,4 @@
-** #Bem vindo ao Projeto Simula Covid wiki!**
+# **Bem vindo ao Projeto Simula Covid wiki!**
 
 Somos um grupo interdisciplinar de Pesquisadores com o objetivo desenvolver uma ampla gama de pesquisas baseadas nas simulações do MODELO DE DISPERSÃO DO CORONAVIRUS (MD Corona) e apoiar outras pesquisas que estejam preocupadas com a dispersão do vírus e seus impactos nas diversas áreas da sociedade no curto e médio prazos. 
 
