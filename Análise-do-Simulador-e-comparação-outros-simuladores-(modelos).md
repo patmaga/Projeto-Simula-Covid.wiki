@@ -2,9 +2,8 @@
 
 Análise do próprio modelo em si. O software construído no ambiente de modelagem programável multiagente NetLogo é uma ferramenta complexa com variáveis dinâmicas - estudá-lo é importante para compreender a relevância dos parâmetros e como a interação entre os agentes se reflete nas curvas de distribuição. Neste objetivo específico iremos comparar o software com diversos outros modelos semelhantes detalhados no Apêndice 2 deste projeto.
 
-## Desenvolvimento do Nosso simulador 
-
-O modelo pode ser aprimorado com a incorporação de novos fatores, como proporção de infecções leves/severas. Dinâmicas  mais complexas podem ser introduzidas, permitindo variar o percentual de adesão ao confinamento ao longo do tempo ou simulando diferentes cenários de início/encerramento de políticas de quarentena.
+## Resumo dos diferentes modelos  
+bla bla (pat)
 
 
 ### Outros Modelos de Simulação sobre o coronavírus (que pretendemos analisar).
