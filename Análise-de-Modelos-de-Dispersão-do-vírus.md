@@ -1,3 +1,4 @@
+## Modelos matemáticos
 A lista abaixo não representa a totalidade dos modelos disponíveis, mas aqueles que até o presente momento julgamos serem relevantes para a comparação com o MD Corona. 
 
 Yeghikyan G. 
@@ -18,3 +19,5 @@ CHIME https://penn-chime.phl.io/,
 
 (Ferguson et al., 2020)
 https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf  .
+
+## Links de simuladores 
