@@ -5,6 +5,7 @@ Somos um grupo interdisciplinar de Pesquisadores com o objetivo desenvolver uma 
 Temos uma grande preocupação com a publicização dos resultados mais relevantes da pesquisa para um público amplo que vai além da esfera acadêmica. O modelo é interativo e pode ser modificado com base em parâmetros diversos, este projeto visa aprimorar o uso da ferramenta para fins educacionais e, ainda que de forma cautelosa, como ferramenta para a tomada de decisões.
 
 **Quem Somos?**
+
 Dr. José Paulo Guedes Pinto (UFABC)
 
 Dra. Patrícia Magalhães (Universidade de Bristol)
