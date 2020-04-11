@@ -1,5 +1,5 @@
 ## Objetivo
-Postem aqui demandas gerais de jornais, rádios, revistas, TVs, mídia em geral. Faremos um esquema demanda/resolução.
+Postem aqui demandas gerais de agentes públicos, médicos, pesquisadores, jornais, rádios, revistas, TVs, mídia em geral. Faremos um esquema demanda/resolução.
 Demanda: pessoa, hora e texto
 Resolução: pessoa, hora e texto (deleta demanda se for o caso)
 
