@@ -52,8 +52,23 @@ A Coréia do Sul mostrou o caminho para estancar a epidemia. Em 3 semanas quebro
 Bolsonaro, Mandetta, Gabbardo, Wanderson de Oliveira...esses são os nomes daqueles q estão construindo um genocídio no país. Após primeiro mês de epidemia, fizeram 62 mil testes, em um pais com 220 milhões de pessoas. Com 1/4 da população, a Coréia fez 320 mil testes no primeiro mês, detectando transmissores assintomáticos, cerca de 8 mil. Para detectá-los a razão número de testes/número de contaminados foi de 40/1. Com esses números aguardando testes, devemos ter perto de 60 mil contaminados, a razão testes/contaminados é próxima de 1. 
 Fizemos 40 vezes menos do que o necessário.
 
+##### Resolvido Zé Paulo 17:31 11/04
+E-mail do Igor Abreu (médico tórax Santa MArcelina)
+
+Zé. É isso mesmo. A visão do autor do texto sobre o que está acontecendo no Brasil está corretíssima.
+
+Além desta leitura muito clara do que vem acontecendo, precisamos ressaltar que o Governo busca uma "bala de prata" para endossar as ações equivocadas que estão sendo adotadas e justificar a manutenção do erro. A "bala de prata" em questão é a Cloroquina, cujo uso off label para esta finalidade é muito controverso. (veja o artigo saído do forno que te encaminho em anexo). Mas para o governo, a cloroquina atende todos os propósitos políticos e joga uma "cortina de fumaça" sobre os olhos da sociedade que passa a aceitar a não realização dos testes em massa na população para uma doença que "já tem um remédio". A cloroquina também servirá de justificativa para o final da quarentena (que só está sendo mantida pelos governadores com propósitos políticos e não com o objetivo de combater a pandemia). Quando isso acontecer, nossa situação ficará muito parecida com aquilo que acontece em Nova York hoje.
+
+Mais um dado interessante. O teste rápido (que avalia os anticorpos IgM e IgG, ou seja, permite avaliar se a pessoa tem doença na fase aguda - transmissível, ou se a pessoa já teve a doença e está imunizada) custa R$100,00 a caixa (com 20 testes). Não entendo porque ainda não compraram milhões de testes para o uso maciço na população.
+
+Link artigo: https://www.bmj.com/content/369/bmj.m1432
+Além disso ele deixou essa mensagem no zap: "Este é o prospecto do teste rápido para COVID. A caixa com 20 testes custa R$100,00 se comprarmos da importadora. Se comprarmos diretamente da fonte deve custar uma 30% mais barato."
+E a imagem do TESTE PARA ANTICORPOS DE SARS-COV-2 (IMUNOCROMATOGRAFIA COM OURO COLOIDAL) no nosso zap da equipe
+
+
+
 *****
-### RESOLVIDO! Pat 11h05 
+#### RESOLVIDO! Pat 11h05 
 José Paulo Guedes Pinto 11/04 10:27
 Dúvida modelo COVID x redes small world
 Olá, Dra. Patrícia, tudo bem?
