@@ -53,6 +53,7 @@ Bolsonaro, Mandetta, Gabbardo, Wanderson de Oliveira...esses são os nomes daque
 Fizemos 40 vezes menos do que o necessário.
 
 *****
+### RESOLVIDO! Pat 11h05 
 José Paulo Guedes Pinto 11/04 10:27
 Dúvida modelo COVID x redes small world
 Olá, Dra. Patrícia, tudo bem?
