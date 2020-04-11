@@ -4,7 +4,7 @@
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
-Sobre diversos modelos https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
+Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
 How can coronavirus models get it so wrong?
 https://www.theguardian.com/world/2020/apr/07/how-can-coronavirus-models-get-it-so-wrong?CMP=Share_iOSApp_Other
@@ -21,3 +21,13 @@ https://covid19.healthdata.org/united-kingdom
 
 Rastreador do Covid-19 no brasil
 https://bing.com/covid
+
+2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins CSSE
+https://github.com/CSSEGISandData/COVID-19
+
+Sobre guerra por suplementos e insumos entre países
+https://www.nytimes.com/2020/04/09/world/coronavirus-equipment-rich-poor.html?referringSource=articleShare
+
+Como bilionários estão ganhando dinheiro nesta crise (socilaização das perdas)
+https://www.vanityfair.com/news/2020/04/how-private-equity-is-winning-the-coronavirus-crisis
+
