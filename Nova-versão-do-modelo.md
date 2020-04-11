@@ -21,11 +21,10 @@ Mas isso num sistema calibrado (URGENTE).
 
 * Reclassificar as turtles em diferentes condições de saúde e idade. 10% da população é vulnerável (doenças pré existente - como definir esse numero?). Essa função da condição do indivíduo leva em conta se é vulnerável e qual a idade. Isso vira um cociente que peso na chance de recuperação. 
 
-*Maria - Fazer uma simulação com recorte social:
-com turtles de cores diferentes para fazer um recorte de gênero e cor.
+* Maria - Fazer uma simulação com recorte social:
+com turtles de cores diferentes para representar diferença de gênero e cor.
 Podemos colocar funções diferentes para dar pesos a chance de recuperação dependendo da cor/genero.
-morre mais homens (checar isso em qual proporção).
-Isso é fácil de fazer
+Ao que parece morre mais homens (checar isso e em qual proporção).
 
 *  E eu acho que não faz sentido mt morrer de velhice…. Talvez tirar essa possibilidade. (discutir)
 
