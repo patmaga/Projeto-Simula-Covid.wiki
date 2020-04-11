@@ -1,8 +1,14 @@
-# Recebi um pedido de um jornalista Amigo da Carta Capital - eles querem publicar uma denúncia contra o governo mas querem um posicionamento de um infectologista antes de dar prosseguir.
-**Alguém pode ajudar?**
+## Objetivo
+Postem aqui demandas gerais de jornais, rádios, revistas, TVs, mídia em geral. Faremos um esquema demanda/resolução.
+Demanda: pessoa, hora e texto
+Resolução: pessoa, hora e texto (deleta demanda se for o caso)
 
-## O pedido:
- "Rola de pedir pra dar uma olhada no texto? Pra verificar lógica de argumentação e os dados apresentados. Se estiver tudo ok eles vão prosseguir com a denúncia.
+
+### Demandas
+Patrícia 11/04 10:22
+Recebi um pedido de um jornalista Amigo da Carta Capital - eles querem publicar uma denúncia contra o governo mas querem um posicionamento de um infectologista antes de dar prosseguir. Alguém pode ajudar?
+
+"Rola de pedir pra dar uma olhada no texto? Pra verificar lógica de argumentação e os dados apresentados. Se estiver tudo ok eles vão prosseguir com a denúncia.
  É basicamente dizendo que os testes em massa que o governo está propondo virão tarde demais pra conseguir barrar o espalhamento do vírus."
 
 ### A carta enviada pelo Ricardo Knudsen
