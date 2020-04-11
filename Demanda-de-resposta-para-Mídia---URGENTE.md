@@ -1,9 +1,9 @@
 # Recebi um pedido de um jornalista Amigo da Carta Capital - eles querem publicar uma denúncia contra o governo mas querem um posicionamento de um infectologista antes de dar prosseguir.
-Alguém pode ajudar?
+****Alguém pode ajudar?
 
 ## O pedido:
  "Rola de pedir pra dar uma olhada no texto? Pra verificar lógica de argumentação e os dados apresentados. Se estiver tudo ok eles vão prosseguir com a denúncia.
- É basicamente dizendo que os testes em massa que o governo está propondo virão tarde demais pra conseguir barrar o espalhamento do vírus.
+ É basicamente dizendo que os testes em massa que o governo está propondo virão tarde demais pra conseguir barrar o espalhamento do vírus."
 
 ### A carta enviada pelo Ricardo Knudsen
  
