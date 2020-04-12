@@ -45,7 +45,7 @@ Ricardo Knudsen
 Comentários sites
 Com a testagem em massa no início da epidemia, e o isolamento de assintomáticos, a Coréia parou a epidemia. Depois de 1 mês voltou à normalidade, controlando um número residual diário de algumas dezenas de casos diários. Só 0,02% da população foi contagiada, mas foram necessários 40 vezes mais testes. Não o número de testes que conta, mas a proporção para achar os transmissores. Trazer 320 mil testes agora é irrisório, pois se contarmos os assintomáticos, já temos mais de 100 mil casos.
 
-Os editorialistas ainda não entenderam q a testagem em massa não é só para ter dados, é para estancar a epidemia! Agindo precocemente e rastreando transmissores assintomáticos, a Coréia detectou 8 mil contaminados com apenas 320 mil testes. Mas para achar os assintomáticos, a razão entre o número de testes e o de contaminado foi de 40/1. Não é o número de testes, é a razão! Por isso a precocidade é importante. Qdo há 5 mil casos por dia, a estratégia coreana não é mais possíve
+Os editorialistas ainda não entenderam q a testagem em massa não é só para ter dados, é para estancar a epidemia! Agindo precocemente e rastreando transmissores assintomáticos, a Coréia detectou 8 mil contaminados com apenas 320 mil testes. Mas para achar os assintomáticos, a razão entre o número de testes e o de contaminado foi de 40/1. Não é o número de testes, é a razão! Por isso a precocidade é importante. Qdo há 5 mil casos por dia, a estratégia coreana não é mais possível
 
 A Coréia do Sul mostrou o caminho para estancar a epidemia. Em 3 semanas quebrou o seu crescimento exponencial. Em 1 mês retornaram à quase normalidade social e econômica. Graças à estratégia de rastrear e isolar transmissores assintomáticos, a Coréia teve um total de 10 mil contaminados, ou 0,02% da sua população, o crescimento de casos é residual e mantido sob controle. Foram apenas 200 mortos. Devido à ação precoce, usaram só 400 mil testes. Bolsonaro e Mandetta terão q explicar pq não preservamos vidas e economia do modo coreano, visto termos sido um dos últimos países atingidos.
 
@@ -56,7 +56,7 @@ Boa tarde Carlos,
 
 Usei os dados dos sites Statista (Statista - The Statistics Portal), Worldometer http://www.worldometers.info/coronavirus/) e Our World in Data ( https://ourworldindata.org/covid-testing).
 
-Os pdf anexos mostram dados sobre os números de testes na Europa (base 8/4/20) e na Coréia do Sul (base 11/04/20).
+Os pdf anexos (links para o PDF , 2, 3) mostram dados sobre os números de testes na Europa (base 8/4/20) e na Coréia do Sul (base 11/04/20).
 
 Na Coréia, foram 10.480 casos confirmados e 510.470 testes realizados. A razão entre o número de testes e o de casos confirmados foi de 49. Na Itália e Espanha, a razão foi de apenas 6 e 2, respectivamente. Nos USA, foi também de 6.
 
