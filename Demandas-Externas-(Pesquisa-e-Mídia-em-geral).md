@@ -51,9 +51,34 @@ A Coréia do Sul mostrou o caminho para estancar a epidemia. Em 3 semanas quebro
 
 Bolsonaro, Mandetta, Gabbardo, Wanderson de Oliveira...esses são os nomes daqueles q estão construindo um genocídio no país. Após primeiro mês de epidemia, fizeram 62 mil testes, em um pais com 220 milhões de pessoas. Com 1/4 da população, a Coréia fez 320 mil testes no primeiro mês, detectando transmissores assintomáticos, cerca de 8 mil. Para detectá-los a razão número de testes/número de contaminados foi de 40/1. Com esses números aguardando testes, devemos ter perto de 60 mil contaminados, a razão testes/contaminados é próxima de 1. 
 Fizemos 40 vezes menos do que o necessário.
+### As fontes que o Ricardo usou - Achei importante deixar aqui no contexto
+Boa tarde Carlos,
+
+Usei os dados dos sites Statista (Statista - The Statistics Portal), Worldometer http://www.worldometers.info/coronavirus/) e Our World in Data ( https://ourworldindata.org/covid-testing).
+
+Os pdf anexos mostram dados sobre os números de testes na Europa (base 8/4/20) e na Coréia do Sul (base 11/04/20).
+
+Na Coréia, foram 10.480 casos confirmados e 510.470 testes realizados. A razão entre o número de testes e o de casos confirmados foi de 49. Na Itália e Espanha, a razão foi de apenas 6 e 2, respectivamente. Nos USA, foi também de 6.
+
+A tabela abaixo mostra os dados para vários países. Como se vê, nem mesmo a Alemanha chegou perto da razão de testagem da Coréia, o que ajuda a explicar pq não foram tão bem sucedidos em estancar a epidemia.
+
+Chama a atenção que países que fizeram testagem intensiva, como Coréia, Alemanha e Suiça, tem mortalidade aparente baixa, entre 2% e 4%. Já países como Espanha, Itália, GB e França que testam apenas aqueles com sintomas, tem mortalidade aparente entre 10 e 12%. Evidentemente, nesses países o número de contaminados é muito subestimado (ou seja, a razão de testagem real é ainda menor!), o que faz com que a mortalidade pareça maior. O caso dos USA é um pouco particular, pois começaram com testagem baixa e agora aumentaram bastante a frequência.
+
+image + pdf...
+
+
+É importante denunciar o Ministério da Saúde, que tem tentado desqualificar a estratégia coreana e tem a pretensão de dizer que o Brasil fará melhjor do que a Coréia. Já perdemos essa chance, mas o ministério quer confundir os conceitos, para mentir à população.
+
+Matéria recente do O Estado (anexo), informou o que segue:
+
+"O Ministério da Saúde classificou como "satisfatória" a capacidade de o Brasil oferecer testes para identificar contaminações pelo novo coronavírus, se comparada com os demais Países do mundo. O secretário-executivo da pasta, João Gabbardo dos Reis, minimizou o desempenho da Coreia do Sul, considerada referência na aplicação de testes na população.
+
+"Estamos sendo questionados com relação ao número de testes. Qual o melhor país? Coreia do Sul? Não chegou a fazer 500 mil estes. Testou 450 mil pessoas. Alguém pode dizer que a população é de 50 e poucos milhões (51,47 milhões). É um quarto da nossa. Vamos fazer muito mais. Antes de criticar o que estamos fazendo, é legal comparar com os demais. A questão do teste é extremamente complexa. O que o Ministério da Saúde tem conseguido é motivo de satisfação", afirmou."
+
+Gabbardo tenta esconder a negligência do governo, que permitiu fazer apenas 62 mil testes no primeiro mês da epidemia (a Coréia fez cerca de 400 mil) e os erros de estratégia que nos fizeram perder o timing, que permitiria estancar a epidemia.
 
 ##### Resolvido Zé Paulo 17:31 11/04
-E-mail do Igor Abreu (médico tórax Santa MArcelina)
+E-mail do Igor Abreu (médico tórax Santa Marcelina)
 
 Zé. É isso mesmo. A visão do autor do texto sobre o que está acontecendo no Brasil está corretíssima.
 
