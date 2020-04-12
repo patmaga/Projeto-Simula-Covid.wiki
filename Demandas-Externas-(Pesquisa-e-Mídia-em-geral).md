@@ -56,7 +56,7 @@ Boa tarde Carlos,
 
 Usei os dados dos sites Statista (Statista - The Statistics Portal), Worldometer http://www.worldometers.info/coronavirus/) e Our World in Data ( https://ourworldindata.org/covid-testing).
 
-Os pdf anexos (links para o PDF , 2, 3) mostram dados sobre os números de testes na Europa (base 8/4/20) e na Coréia do Sul (base 11/04/20).
+Os pdf anexos (links para o PDF [MinisterioBR](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Minist%C3%A9rio%20exalta%20capacidade%20de%20testar%20coronav%C3%ADrus%20e%20minimiza%20subnotifica%C3%A7%C3%B5es%20-%20.pdf), [Teste Coreia](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/_South%20Korea_%20coronavirus%20infections%20recoveries%20and%20test%20cases%202020%20Statist.pdf), [teste Europa](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/_Coronavi)) mostram dados sobre os números de testes na Europa (base 8/4/20) e na Coréia do Sul (base 11/04/20).
 
 Na Coréia, foram 10.480 casos confirmados e 510.470 testes realizados. A razão entre o número de testes e o de casos confirmados foi de 49. Na Itália e Espanha, a razão foi de apenas 6 e 2, respectivamente. Nos USA, foi também de 6.
 
