@@ -64,7 +64,7 @@ A tabela abaixo mostra os dados para vários países. Como se vê, nem mesmo a A
 
 Chama a atenção que países que fizeram testagem intensiva, como Coréia, Alemanha e Suiça, tem mortalidade aparente baixa, entre 2% e 4%. Já países como Espanha, Itália, GB e França que testam apenas aqueles com sintomas, tem mortalidade aparente entre 10 e 12%. Evidentemente, nesses países o número de contaminados é muito subestimado (ou seja, a razão de testagem real é ainda menor!), o que faz com que a mortalidade pareça maior. O caso dos USA é um pouco particular, pois começaram com testagem baixa e agora aumentaram bastante a frequência.
 
-image + pdf...
+![](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Tabela_Testes.jpg)
 
 
 É importante denunciar o Ministério da Saúde, que tem tentado desqualificar a estratégia coreana e tem a pretensão de dizer que o Brasil fará melhjor do que a Coréia. Já perdemos essa chance, mas o ministério quer confundir os conceitos, para mentir à população.
