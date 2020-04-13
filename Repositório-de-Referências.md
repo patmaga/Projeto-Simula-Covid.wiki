@@ -33,3 +33,7 @@ https://www.vanityfair.com/news/2020/04/how-private-equity-is-winning-the-corona
 
 Sobre os números alarmantes de infecção e morbidade na população preta norte-americana
 https://www.nytimes.com/2020/04/07/us/coronavirus-race.html?campaign_id=154&emc=edit_cb_20200407&instance_id=17458&nl=coronavirus-briefing&regi_id=122978666&segment_id=24239&te=1&user_id=ace124de364b5609a209fc8d98efb830
+
+Dados US
+https://coronavirus.1point3acres.com/
+
