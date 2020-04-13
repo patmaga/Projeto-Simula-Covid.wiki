@@ -37,3 +37,14 @@ https://www.nytimes.com/2020/04/07/us/coronavirus-race.html?campaign_id=154&emc=
 Dados US
 https://coronavirus.1point3acres.com/
 
+Donald Trump is wrong, the economic hit of the coronavirus will last for years
+https://www.theguardian.com/business/2020/apr/13/donald-trump-is-wrong-the-economic-hit-of-the-coronavirus-will-last-for-years?CMP=Share_iOSApp_Other
+
+World must combat looming debt meltdown in developing countries
+https://www.theguardian.com/business/2020/apr/07/world-must-combat-looming-debt-meltdown-in-developing-countries-covid-19?CMP=Share_iOSApp_Other
+
+The 2008 financial crisis will be seen as a dry run for Covid-19 cataclysm
+https://www.theguardian.com/business/2020/apr/08/the-2008-financial-crisis-will-be-seen-as-a-dry-run-for-covid-19-cataclysm?CMP=Share_iOSApp_Other
+
+In this moment of crisis, macho leaders are a weakness not a strength
+https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-coroanvirus-toxic-masculinity?CMP=Share_iOSApp_Other
