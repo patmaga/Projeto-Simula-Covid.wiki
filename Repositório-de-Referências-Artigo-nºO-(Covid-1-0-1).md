@@ -19,12 +19,6 @@ https://www.theguardian.com/world/2020/apr/07/uk-will-be-europes-worst-hit-by-co
 Artigo / Modelo mortes etc nos EUA e UK
 https://covid19.healthdata.org/united-kingdom
 
-Rastreador do Covid-19 no brasil
-https://bing.com/covid
-
-2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins CSSE
-https://github.com/CSSEGISandData/COVID-19
-
 Sobre guerra por suplementos e insumos entre países
 https://www.nytimes.com/2020/04/09/world/coronavirus-equipment-rich-poor.html?referringSource=articleShare
 
@@ -33,9 +27,6 @@ https://www.vanityfair.com/news/2020/04/how-private-equity-is-winning-the-corona
 
 Sobre os números alarmantes de infecção e morbidade na população preta norte-americana
 https://www.nytimes.com/2020/04/07/us/coronavirus-race.html?campaign_id=154&emc=edit_cb_20200407&instance_id=17458&nl=coronavirus-briefing&regi_id=122978666&segment_id=24239&te=1&user_id=ace124de364b5609a209fc8d98efb830
-
-Dados US
-https://coronavirus.1point3acres.com/
 
 Donald Trump is wrong, the economic hit of the coronavirus will last for years
 https://www.theguardian.com/business/2020/apr/13/donald-trump-is-wrong-the-economic-hit-of-the-coronavirus-will-last-for-years?CMP=Share_iOSApp_Other
