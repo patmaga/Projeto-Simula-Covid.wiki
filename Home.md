@@ -20,4 +20,6 @@ Dr. Luiz Martins (UFABC)
 
 Dra. Maria Caramez Carlotto (UFABC)
 
+Dr. Demétrio Toledo (UFABC)
+
 para contatos jose.guedes@ufabc.edu.br
