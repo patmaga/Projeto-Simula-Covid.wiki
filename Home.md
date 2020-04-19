@@ -22,4 +22,12 @@ Dra. Maria Caramez Carlotto (UFABC)
 
 Dr. Demétrio Toledo (UFABC)
 
+Consultoras(es): 
+
+Dr. Igor Abreu (Hospital Santa Marcelina)
+
+Dra. Morgana 
+
+Dr. Leandro Bernanrdo (Hopital Municipal Ilha Bela)
+
 para contatos jose.guedes@ufabc.edu.br
