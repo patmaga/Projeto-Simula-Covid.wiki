@@ -14,6 +14,8 @@ Mantra do prefeito "Ciência pra preservar vidas."
 
 **Problema de viés** - Problemas de viés. O viés amostral é uma possível fonte de erros amostrais, o que ocorre quando a amostra é escolhida de forma que alguns indivíduos têm menor probabilidade de serem inclusos na amostra do que outros. Isto leva a erros amostrais que têm uma prevalência a serem positivos ou negativos. Tais erros podem ser considerados erros sistemáticos.
 
+**Subnotificação** - fazer um gráfico com os dados que o Luiz tabulou e debater isso á luz inclsuvie do que fez o Observatório Covid-19 pro UOL, sobre obitos etc. 
+
 **Imunidade** - há um extenso debate sobre a questão da imunidade, é possível saber se as pessoas que de fato pegaram covid-19, sintomáticos ou não, recuperadas ou não, são imunes e não podem pegar de novo (painel NYT)
 
 **Dinãmica do contágio** - Modelos UNESP alega que pico do interior é em 3 semanas, modelos de curvas epid~emuicas, etc (Prefeito está brincando com fogo) - com diz Atila "Se você não para voluntariamente e controladamente, paga um preço caro. Ganha uma semana ou duas e perde muito, muito mais" 
