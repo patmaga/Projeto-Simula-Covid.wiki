@@ -1,3 +1,8 @@
+# Link para googledocs
+
+https://docs.google.com/document/d/1ebBtbW9xyOZFS6X_SqyUv6tb9Kxhpk7GWh4ifjPeuKE/edit
+
+
 ### Introdução 
 
 No dia 17 de Abril de 2020, a prefeitura de São José dos Campos, maior cidade de região do Vale do Paraíba no Estado de São Paulo publicou decreto que libera o funcionamento de estabelecimentos comerciais nas princpapis ruas do comérci e nos shoppings.
