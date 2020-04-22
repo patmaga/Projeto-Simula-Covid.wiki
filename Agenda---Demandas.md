@@ -1,4 +1,4 @@
-#reuniões da semana
+# reuniões da semana
 
 ### 23/04 quinta feira 14h30 - Reunião geral do Mosaico 
 Pauta: 
