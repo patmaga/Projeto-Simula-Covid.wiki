@@ -9,13 +9,10 @@ Argumentos de natureza demográfica:
 Geral sobre o modelo:
 - Importante enfatizar que ele foca na transmissão CUMUNITÁRIA e não quer refazer os casos importados (crítica do R2).
 - Argumentar sobre a disposição aleat[oria das pessoas na grade. 
-
--O número de casos deveria obedecer uma escala de proporção mais realista.
+- O número de casos deveria obedecer uma escala de proporção mais realista.
 3,3% é muito grande. [O mesmo resultado é obtido com menos pessoas]. 
-
--Inclusão de mortes e nascimento desnecessárias, dado que a simulação dura apenas 2 anos. morte inexorável aos 50 anos é no mínimo incorreta. [não afeta a simulação, mas vamos mudar para 70 – média Brasil].
-
--A probabilidade uniforme de chances de recuperação, o que não corresponderia a realidade, pois esta taxa é diferente e depende da idade. E eu acrescentaria condição social. Precisamos colocar isso urgente.
+- Inclusão de mortes e nascimento desnecessárias, dado que a simulação dura apenas 2 anos. morte inexorável aos 50 anos é no mínimo incorreta. [não afeta a simulação, mas vamos mudar para 70 – média Brasil].
+- A probabilidade uniforme de chances de recuperação, o que não corresponderia a realidade, pois esta taxa é diferente e depende da idade. E eu acrescentaria condição social. Precisamos colocar isso urgente.
 
 Geral sobre Reviews
  
