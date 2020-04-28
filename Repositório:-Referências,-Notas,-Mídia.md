@@ -1,5 +1,7 @@
 ## Notas para o Vale do Paraíba
-Link para o texto
+Link para os textos: a [Nota](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Nota-Dados%20do%20prefeito%20de%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20s%C3%A3o%20question%C3%A1veis.docx)
+
+
 
 ## Repositório de Referências Artigo nºO (Covid 1 0 1)
 ### Referências Brutas (pouca descrição e/ou só o link)
