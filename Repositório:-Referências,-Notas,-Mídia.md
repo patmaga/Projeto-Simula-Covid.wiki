@@ -1,7 +1,10 @@
 ## Notas para o Vale do Paraíba
-Link para os textos: a [Nota](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Nota-Dados%20do%20prefeito%20de%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20s%C3%A3o%20question%C3%A1veis.docx)
+Link para os textos: 
 
+a [Nota](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Nota-Dados%20do%20prefeito%20de%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20s%C3%A3o%20question%C3%A1veis.docx)
 
+[Release para mídia](
+https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midia%20Pesquisadores%20rebatem%20dados%20utilizados%20pela%20prefeitura%20de%20SJC%20para%20justificar%20reabertura%20do%20com%C3%A9rcio.odt)
 
 ## Repositório de Referências Artigo nºO (Covid 1 0 1)
 ### Referências Brutas (pouca descrição e/ou só o link)
