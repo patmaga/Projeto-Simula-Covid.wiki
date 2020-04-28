@@ -1,8 +1,12 @@
-# Objetivos
+# O objetivo é que haja um desenvolvimento contínuo do código em diálogo com a evolução das análises e discussões do grupo de pesquisa. 
 
-Aprimorar o simulador -  Por ser uma doença recente, muitos dos fatores que influenciam a difusão da Covid-19 ainda são pouco compreendidos. Para manter o modelo atualizado, é preciso revisar continuamente sua dinâmica de simulação, conforme novos conhecimentos (Wu & McGoogan 2020) se consolidam a respeito da disseminação da doença. 
+## Artigos que mostram as consequências de sair antes da hora
 
- O objetivo é que haja um desenvolvimento contínuo do código em diálogo com a evolução das análises e discussões do grupo de pesquisa. 
+https://www.medrxiv.org/content/10.1101/2020.04.03.20052084v1.full.pdf+html
+
+## Ensaio sobre saída usando o nosso Simulador MD Corona
+
+[documento word](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Ensaios%20sobre%20o%20modelo_MD%20corona.docx)
 
 ## ideias a serem implementadas no simulador
 
