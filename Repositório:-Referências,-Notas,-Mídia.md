@@ -1,8 +1,8 @@
 ## Notas para o Vale do Paraíba
-
+Link para o texto
 
 ## Repositório de Referências Artigo nºO (Covid 1 0 1)
-# Referências Brutas (pouca descrição e/ou só o link)
+### Referências Brutas (pouca descrição e/ou só o link)
 
 Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
@@ -40,6 +40,10 @@ https://www.theguardian.com/business/2020/apr/08/the-2008-financial-crisis-will-
 In this moment of crisis, macho leaders are a weakness not a strength
 https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-coroanvirus-toxic-masculinity?CMP=Share_iOSApp_Other
 
+
+
+# Demais Referências
+ 
 ## Referências Trabalhadas (com descrição do que é relevante)
 
 Toda atenção básica tá aprendendo os procedimentos de entubacao e questões médicas mais de emergência, mas não vai ter respirador pra o tanto de médico qualificado pra entubar pacientes. Como a China tem o monopólio da produção industrial e deixou geral refém e sem ter muito o que fazer. Um bom texto sobre esse assunto. Just in time. Ninguém tem estoque
