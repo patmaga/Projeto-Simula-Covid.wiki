@@ -48,10 +48,14 @@ https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-co
  
 ## Referências Trabalhadas (com descrição do que é relevante)
 
+[Risco de contagio pelo ar](https://www.biorxiv.org/content/10.1101/2020.03.08.982637v1)
+Conclusions Room ventilation, open space, proper use and disinfection of toilet can effectively limit aerosol transmission of SARS-CoV-2. Gathering of crowds with asymptomatic carriers is a potential source of airborne SARS-CoV-2. The virus aerosol deposition on protective apparel or floor surface and their subsequent resuspension is a potential transmission pathway and effective sanitization is critical in minimizing aerosol transmission of SARS-CoV-2
+
 Toda atenção básica tá aprendendo os procedimentos de entubacao e questões médicas mais de emergência, mas não vai ter respirador pra o tanto de médico qualificado pra entubar pacientes. Como a China tem o monopólio da produção industrial e deixou geral refém e sem ter muito o que fazer. Um bom texto sobre esse assunto. Just in time. Ninguém tem estoque
 https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-ability-to-make-things-including-vaccines/amp/?__twitter_impression=true
 
 ## Referências Brutas (pouca descrição e/ou só o link)
+
 
 [missing deaths](https://www.nytimes.com/interactive/2020/04/21/world/coronavirus-missing-deaths.html) NYT referencia importante sobre a subnotificação.
 
