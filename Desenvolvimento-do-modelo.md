@@ -1,14 +1,14 @@
-### O objetivo é que haja um desenvolvimento contínuo do código em diálogo com a evolução das análises e discussões do grupo de pesquisa. 
+## O objetivo é que haja um desenvolvimento contínuo do código em diálogo com a evolução das análises e discussões do grupo de pesquisa. 
 
-## Artigos que mostram as consequências de sair antes da hora
+### Artigos que mostram as consequências de sair antes da hora
 
 https://www.medrxiv.org/content/10.1101/2020.04.03.20052084v1.full.pdf+html
 
-## Ensaio sobre saída usando o nosso Simulador MD Corona
+### Ensaio sobre saída usando o nosso Simulador MD Corona
 
 [documento word](https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Ensaios%20sobre%20o%20modelo_MD%20corona.docx)
 
-## ideias a serem implementadas no simulador
+#### Ideias a serem implementadas no simulador
 
 O modelo pode ser aprimorado com a incorporação de novos fatores, como proporção de infecções leves/severas. Dinâmicas mais complexas podem ser introduzidas, permitindo variar o percentual de adesão ao confinamento ao longo do tempo ou simulando diferentes cenários de início/encerramento de políticas de quarentena.
 
