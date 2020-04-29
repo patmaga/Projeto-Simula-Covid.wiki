@@ -9,8 +9,8 @@ https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midi
 
 Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
-How can coronavirus models get it so wrong?
-https://www.theguardian.com/world/2020/apr/07/how-can-coronavirus-models-get-it-so-wrong?CMP=Share_iOSApp_Other
+[How can coronavirus models get it so wrong?]
+(https://www.theguardian.com/world/2020/apr/07/how-can-coronavirus-models-get-it-so-wrong?CMP=Share_iOSApp_Other)
 
 Poluição do ar é fator tbm https://www.theguardian.com/environment/2020/apr/07/air-pollution-linked-to-far-higher-covid-19-death-rates-study-finds?CMP=Share_iOSApp_Other
 Poluição do ar como fator de risco 
