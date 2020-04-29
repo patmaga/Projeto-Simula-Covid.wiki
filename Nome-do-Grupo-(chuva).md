@@ -1,5 +1,4 @@
 ## Nomes pro site e pra "cara" pública do grupo.
-# OLA
 Pensem que o texto vai estar algo do tipo: "O Mosaico-19, grupo multidiciplinar formado por economistas, nerds, e jesus, criou a plataforma "FaltaPouco.com.br" onde a população Brasileiras poderá fazer simulações de como o isolamento social impacta a contaminação por coronavirus."
 
 ## Chuva de ideias (nesta parte sem julgamentos)
