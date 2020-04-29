@@ -60,6 +60,8 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 ## Referências Brutas (pouca descrição e/ou só o link)
 
 
+"Nós temos 8 mil casos. Se a gente entender que tem de 15 a 20 de não diagnosticados para cada um desses, a gente tem uma base de 140 mil pessoas infectadas. Isso projeta para as próximas duas semanas a necessidade de 21 mil leitos de enfermaria e 7 mil de CTI, o que obviamente é matematicamente impossível.[Colapso Rio 29/04/2020 ( globo)](https://g1.globo.com/rj/rio-de-janeiro/noticia/2020/04/29/secretario-diz-que-rj-esta-em-curva-descontrolada-de-covid-19.ghtml)
+
 [missing deaths](https://www.nytimes.com/interactive/2020/04/21/world/coronavirus-missing-deaths.html) NYT referencia importante sobre a subnotificação.
 
 Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
