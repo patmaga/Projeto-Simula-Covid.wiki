@@ -59,6 +59,11 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ## Referências Brutas (pouca descrição e/ou só o link)
 
+Remdesivir: early findings on experimental coronavirus drug offer 'quite good news'[New drug? NYTimes 20/04/2020](https://www.theguardian.com/world/2020/apr/29/remdesivir-coronavirus-drug-experimental?CMP=Share_iOSApp_Other)
+
+[Casos mortais com crianças ](
+https://www.theguardian.com/society/2020/apr/29/more-cases-of-rare-syndrome-in-children-reported-globally?CMP=Share_iOSApp_Other)
+
 [subnotificação: tracking numero de mortes](https://www.economist.com/graphic-detail/2020/04/16/tracking-covid-19-excess-deaths-across-countries) The Economist, matéria bem extensa - referencia importante como um m[etodo de analisar a subnotificação.
 
 
