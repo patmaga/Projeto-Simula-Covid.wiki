@@ -7,6 +7,7 @@ Pensem que o texto vai estar algo do tipo: "O Mosaico-19, grupo multidiciplinar 
 - Ação interdisciplinar Covid-19
 - Ação transdisciplinar Covid-19
 - Ação transcovid-19
+- Transacovid-19
 - Já posso?
 - Por que nao posso?
 - Quem disse?
