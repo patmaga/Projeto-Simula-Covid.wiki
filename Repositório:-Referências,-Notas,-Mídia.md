@@ -59,6 +59,9 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ## Referências Brutas (pouca descrição e/ou só o link)
 
+[subnotificação: tracking numero de mortes](https://www.economist.com/graphic-detail/2020/04/16/tracking-covid-19-excess-deaths-across-countries) The Economist, matéria bem extensa - referencia importante como um m[etodo de analisar a subnotificação.
+
+
 [Imperial college forecasts / previsões ](https://mrc-ide.github.io/covid19-short-term-forecasts/index.html) Short-term forecasts of COVID. The forecasts produced use the reported daily counts of deaths per country available on the ECDC website:
 https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide e https://www.worldometers.info/coronavirus/
 
