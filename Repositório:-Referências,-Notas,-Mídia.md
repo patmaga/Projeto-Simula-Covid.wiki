@@ -53,6 +53,8 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ## Referências Brutas (pouca descrição e/ou só o link)
 
+https://www.nytimes.com/interactive/2020/04/21/world/coronavirus-missing-deaths.html
+
 Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
 How can coronavirus models get it so wrong?
