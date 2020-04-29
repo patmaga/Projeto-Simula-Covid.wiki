@@ -48,6 +48,9 @@ https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-co
  
 ## Referências Trabalhadas (com descrição do que é relevante)
 
+[Risco de morrer por Covid-19 em SP é até 10 vezes maior em bairros com pior condição social](https://g1.globo.com/sp/sao-paulo/noticia/2020/04/29/risco-de-morrer-por-covid-19-em-sp-e-ate-10-vezes-maior-em-bairros-com-pior-condicao-social.ghtml) 
+Na faixa etária de 40 a 44 anos, o risco de morte é 10 vezes superior nas áreas de maior exclusão social. Nas regiões com melhores condições sociais, 90% das mortes ocorrem nas faixas etárias acima de 60 anos
+
 [Risco de contagio pelo ar](https://www.biorxiv.org/content/10.1101/2020.03.08.982637v1)
 Conclusions Room ventilation, open space, proper use and disinfection of toilet can effectively limit aerosol transmission of SARS-CoV-2. Gathering of crowds with asymptomatic carriers is a potential source of airborne SARS-CoV-2. The virus aerosol deposition on protective apparel or floor surface and their subsequent resuspension is a potential transmission pathway and effective sanitization is critical in minimizing aerosol transmission of SARS-CoV-2
 
