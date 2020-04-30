@@ -32,4 +32,10 @@ Ao que parece morre mais homens (checar isso e em qual proporção).
 
 *  E eu acho que não faz sentido mt morrer de velhice…. Talvez tirar essa possibilidade. (discutir)
 
+## Lista de Modelos de simulação SIR/SEIR e Multiagente 
+Os modelos estão organizados nesse google docs [link](https://docs.google.com/document/d/1h_NNmCfActMBE41Shpei64i8KPfBXwrsn1GOYhfvAd8/edit)
+A proposta atual é estudar os modelos e produzir material de comparação.
+
+
+
 
