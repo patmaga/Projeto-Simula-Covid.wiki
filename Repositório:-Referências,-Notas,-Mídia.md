@@ -59,6 +59,10 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ## Referências Brutas (pouca descrição e/ou só o link)
 
+Pesquisas sobre Imunidade. Possível impacto sobre a expansão da doença e o modelo. [Imunidade ?](https://www.lemonde.fr/les-decodeurs/article/2020/04/29/coronavirus-et-immunite-des-premieres-pistes-et-beaucoup-d-inconnues_6038160_4355770.html)
+
+
+
 Remdesivir: early findings on experimental coronavirus drug offer 'quite good news'[New drug? NYTimes 20/04/2020](https://www.theguardian.com/world/2020/apr/29/remdesivir-coronavirus-drug-experimental?CMP=Share_iOSApp_Other)
 
 [Casos mortais com crianças ](
