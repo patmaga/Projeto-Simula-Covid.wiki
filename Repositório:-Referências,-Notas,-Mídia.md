@@ -59,6 +59,9 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ## Referências Brutas (pouca descrição e/ou só o link)
 
+[Covid e trabalho nO mundo. Relatório da OIT  29/04/2020](https://www.ilo.org/global/about-the-ilo/newsroom/news/WCMS_743036/lang--en/index.htm): As job losses escalate, nearly half of global workforce at risk of losing livelihoods
+The latest ILO data on the labour market impact of the COVID-19 pandemic reveals the devastating effect on workers in the informal economy and on hundreds of millions of enterprises worldwide.
+
 Pesquisas sobre Imunidade. Possível impacto sobre a expansão da doença e o modelo. [Imunidade ?](https://www.lemonde.fr/les-decodeurs/article/2020/04/29/coronavirus-et-immunite-des-premieres-pistes-et-beaucoup-d-inconnues_6038160_4355770.html)
 
 
