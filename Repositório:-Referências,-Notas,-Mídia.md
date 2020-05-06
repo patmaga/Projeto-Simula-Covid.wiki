@@ -9,6 +9,10 @@ https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midi
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
+
+[Covid e endereço 06/05/2020]
+(https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/05/06/no-brasil-covid-19-nao-mata-por-idade-mas-por-endereco-sugere-estudo.htm)
+
 [Artigos CEPR Dobre desigualdades e covid; covid e voto Bolsonaro; tipos de modelos pra estudar covid](https://cepr.org/sites/default/files/news/CovidEconomics12.pdf)
 
 Sobre diversos modelos e desconfinamento Le Monde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
