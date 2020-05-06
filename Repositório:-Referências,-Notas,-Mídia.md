@@ -9,6 +9,8 @@ https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midi
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
+[Artigos CEPR Dobre desigualdades e covid; covid e voto Bolsonaro; tipos de modelos pra estudar covid](https://cepr.org/sites/default/files/news/CovidEconomics12.pdf)
+
 Sobre diversos modelos e desconfinamento Le Monde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
 [How can coronavirus models get it so wrong?](https://www.theguardian.com/world/2020/apr/07/how-can-coronavirus-models-get-it-so-wrong?CMP=Share_iOSApp_Other)
