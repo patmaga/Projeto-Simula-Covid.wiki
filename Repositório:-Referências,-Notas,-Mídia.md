@@ -10,6 +10,8 @@ https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midi
 ### Referências Brutas (pouca descrição e/ou só o link)
 
 
+[Report 21 - Estimating COVID-19 cases and reproduction number in Brazil](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/covid-19/report-21-brazil/)
+
 [Covid e endereço 06/05/2020]
 (https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2020/05/06/no-brasil-covid-19-nao-mata-por-idade-mas-por-endereco-sugere-estudo.htm)
 
