@@ -9,6 +9,7 @@ https://github.com/patmaga/Projeto-Simula-Covid/blob/master/Release%20pra%20midi
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
+[OpenSAFELY: factors associated with COVID-19-related hospital death in the linked electronic health records of 17 million adult NHS patients.](https://www.medrxiv.org/content/10.1101/2020.05.06.20092999v1)Conclusions: We have quantified a range of clinical risk factors for death from COVID-19, some of which were not previously well characterised, in the largest cohort study conducted by any country to date. People from Asian and black groups are at markedly increased risk of in-hospital death from COVID- 19, and contrary to some prior speculation this is only partially attributable to pre-existing clinical risk factors or deprivation; further research into the drivers of this association is therefore urgently required. Deprivation is also a major risk factor with, again, little of the excess risk explained by co-morbidity or other risk factors. The findings for clinical risk factors are concordant with policies in the UK for protecting those at highest risk. Our OpenSAFELY platform is rapidly adding further NHS patients’ records; we will update and extend these results regularly
 
 [Índice de Bem-Estar Urbano](https://ibeu.observatoriodasmetropoles.net.br/mapas/)
 
